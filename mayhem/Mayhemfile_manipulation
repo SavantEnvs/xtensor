@@ -1,0 +1,9 @@
+project: savantenvs/xtensor
+target: manipulation
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/manipulation/testsuite
+cmds:
+  - cmd: /mayhem/manipulation
+    libfuzzer: true
+    timeout: 5

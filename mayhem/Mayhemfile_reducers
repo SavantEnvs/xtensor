@@ -1,0 +1,9 @@
+project: savantenvs/xtensor
+target: reducers
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/reducers/testsuite
+cmds:
+  - cmd: /mayhem/reducers
+    libfuzzer: true
+    timeout: 5

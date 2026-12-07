@@ -1,0 +1,9 @@
+project: savantenvs/xtensor
+target: assign
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/assign/testsuite
+cmds:
+  - cmd: /mayhem/assign
+    libfuzzer: true
+    timeout: 5

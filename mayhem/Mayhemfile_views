@@ -1,0 +1,9 @@
+project: savantenvs/xtensor
+target: views
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/views/testsuite
+cmds:
+  - cmd: /mayhem/views
+    libfuzzer: true
+    timeout: 5
